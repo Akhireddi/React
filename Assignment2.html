@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="root">
+        <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+        <script type="text/babel" src="app2.js"></script>
+    </div>
+
+//2.creating nested header element using JSX
+    <script type="text/babel">
+  const jsxElement = (
+    <div className="title">
+      <h1>hello i am akhila</h1>
+      <h2>i am learning React</h2>
+      <h3>This is the introduction to React! </h3>
+    </div>
+  );
+
+  console.log(jsxElement);
+
+  const root = ReactDOM.createRoot(document.getElementById("root"));
+  root.render(jsxElement);
+</script>
+</body>
+</html>
